@@ -10,4 +10,4 @@ service_type: server | win-agent | linux-agent | ui | api-gateway | portal
 |  ----  | ----  |
 | app-f-kbox-ios | This repo is for iOS application
 | app-f-kbox-mac | This repo is for macOS application
-| lib-network-apple | This repo is a shared library for Apple's ecosystem
+| library-network-apple | This repo is a shared library for Apple's ecosystem
