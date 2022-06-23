@@ -5,7 +5,7 @@ Format: {category}-{service_name}-{service_type}
 category: app | tool | library | sdk 
 > Basically, library should be used as Github sub-module
 
-service_name: such as network \
+service_name: such as api-service \
 service_type: server | win-agent | linux-agent | ios | mac
 
 |  Example Repository Name   | Purpose  |
