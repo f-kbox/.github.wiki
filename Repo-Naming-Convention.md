@@ -6,7 +6,7 @@ category: app | tool | library | sdk
 > Basically, library should be used as Github sub-module
 
 service_name: such as api-service \
-service_type: server | win-agent | linux-agent | ios | mac
+service_type: server | win | linux | ios | mac | apple
 
 |  Example Repository Name   | Purpose  |
 |  ----  | ----  |
